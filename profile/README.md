@@ -1,3 +1,5 @@
+<p><a href="https://creasework.com"><img src="https://creasework.com/logo-wordmark.png" alt="Creasework" height="44"></a></p>
+
 # Creasework
 
 Independent European software studio building sharp, pay-as-you-go developer APIs, no-subscription document conversion tools, and minimalist digital stationery.
