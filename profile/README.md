@@ -15,6 +15,10 @@ Every flagship product ships its own dedicated **Streamable HTTP MCP server** (`
 - **All-in-One Remote MCP Hub:** [`creasework/creasework-mcp`](https://github.com/creasework/creasework-mcp) (Claude Code, Cursor, VS Code, Windsurf, Claude Desktop configs for all 7 servers / 81 tools)
 - **Ready-to-Import n8n Workflows:** [`creasework/creasework-n8n-workflows`](https://github.com/creasework/creasework-n8n-workflows) (6 workflows: DocParse, LeadLens, RegWatch, ShipCheck, GeoPulse, VatProof)
 
+> **Creasework All-Access Agency Pass — €199/mo or €1,990/yr (save 62% vs €523/mo separate)**
+> Pro-tier quotas across **all 7 B2B APIs & 81 MCP tools** in one subscription (**€159.20/mo** × 3 mo with code **`FOUNDING20`**).
+> [**Start Monthly (€199/mo)**](https://buy.stripe.com/3cI5kw4tO3DMdCXdHj6Vq00) · [Start Annual (€1,990/yr — 2 mo free)](https://buy.stripe.com/5kQ8wI7G04HQgP99r36Vq01) · *Dedicated Pro API key bundle across all 7 services emailed from `hello@creasework.com` within 1 hour of checkout · VAT included via Link/Stripe · 1-click cancel.*
+
 ### [Shotmint](https://shotmint.creasework.com) — Web Rendering, Scheduled Snapshots, ProofVault & 51-Tool MCP Server
 
 - **Headless Chromium API & 13 Endpoints:** Screenshots, HTML/URL/Markdown-to-PDF, Handlebars PDF templates, dynamic image templates, visual pixel diffs, frontend QA audits, brand-kit extraction, OCR, Office `.docx`/`.xlsx`/`.pptx`, diagrams, barcodes, and watchdog monitors.
