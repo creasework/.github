@@ -8,7 +8,9 @@ No headless Chromium clusters to babysit. No third-party LLM hallucinations. Zer
 
 ---
 
-## 4-Product Recurring B2B Suite
+## 5-Product Recurring B2B Suite (70 Live MCP Tools)
+
+Every flagship product ships its own dedicated **Streamable HTTP MCP server** (`/mcp` + `/mcp-server`), OpenAPI 3.1 spec (`/openapi.json`), free starter tier, and flat monthly/annual billing (2 months free annual).
 
 ### [Shotmint](https://shotmint.creasework.com) — Web Rendering, Scheduled Snapshots, ProofVault & 51-Tool MCP Server
 
@@ -37,21 +39,28 @@ No headless Chromium clusters to babysit. No third-party LLM hallucinations. Zer
 - **No-Code Live Demo (`POST /api/demo/analyze`):** Paste any pricing or Terms page to extract currency amounts, word count & SHA-256 fingerprint in seconds — no signup.
 - **Automated Diffs & Alerts:** Structured price deltas (`$29 → $39`), bounded line diffs, HMAC-signed JSON webhooks, Slack & Discord alerts, and optional RFC 3161 proof (`freetsa.org`) on Pro/Agency legal watches.
 - **Pricing (2 mo free annual):** **Starter €29/mo** (10 pages, daily) · **Pro €79/mo** (50 pages, hourly + RFC 3161) · **Agency €199/mo** (250 pages, 15-min checks).
-- **1-Click Subscribe:** [Starter €29/mo](https://regwatch.creasework.com/buy/instant?pack=starter_monthly&ref=github) · [**Pro €79/mo**](https://regwatch.creasework.com/buy/instant?pack=pro_monthly&ref=github) · [Agency €199/mo](https://regwatch.creasework.com/buy/instant?pack=agency_monthly&ref=github) · [Pricing & Demo](https://regwatch.creasework.com/pricing) · CLI: [`regwatch-cli`](https://github.com/creasework/regwatch-cli)
+- **1-Click Subscribe:** [Starter €29/mo](https://regwatch.creasework.com/buy/instant?pack=starter_monthly&ref=github) · [**Pro €79/mo**](https://regwatch.creasework.com/buy/instant?pack=pro_monthly&ref=github) · [Agency €199/mo](https://regwatch.creasework.com/buy/instant?pack=agency_monthly&ref=github) · [Pricing & Demo](https://regwatch.creasework.com/pricing) · [6-Tool MCP](https://regwatch.creasework.com/mcp-server) · CLI: [`regwatch-cli`](https://github.com/creasework/regwatch-cli) · Apify: [`regwatch-apify-actor`](https://github.com/creasework/regwatch-apify-actor)
 
 ### [ShipCheck](https://shipcheck.creasework.com) — Website Health Audit (Grade A–F) & 24/7 Monitoring
 
 - **Instant 6-Pillar Audit (`POST /api/demo/audit`):** Uptime/TTFB/redirects, real TLS/SSL certificate expiry, security headers, live broken links, SEO/AI-readiness (`robots.txt`, `sitemap.xml`, `llms.txt`), and email DNS (`SPF`, `DMARC`, `MX`) — plus printable agency-ready reports (`/report/:id`).
 - **CI/CD Gate & Alerts:** Fail deploys on critical regressions with [`creasework/shipcheck-action`](https://github.com/creasework/shipcheck-action) + continuous Slack/Discord/Webhook alerts.
 - **Pricing (2 mo free annual):** **Starter €19/mo** (5 sites, hourly) · **Pro €49/mo** (25 sites, 15-min + CI API) · **Agency €149/mo** (100 sites + white-label reports).
-- **1-Click Subscribe:** [Starter €19/mo](https://shipcheck.creasework.com/buy/instant?pack=starter_monthly&ref=github) · [**Pro €49/mo**](https://shipcheck.creasework.com/buy/instant?pack=pro_monthly&ref=github) · [Agency €149/mo](https://shipcheck.creasework.com/buy/instant?pack=agency_monthly&ref=github) · [Pricing & Demo](https://shipcheck.creasework.com/pricing) · Action: [`shipcheck-action`](https://github.com/creasework/shipcheck-action)
+- **1-Click Subscribe:** [Starter €19/mo](https://shipcheck.creasework.com/buy/instant?pack=starter_monthly&ref=github) · [**Pro €49/mo**](https://shipcheck.creasework.com/buy/instant?pack=pro_monthly&ref=github) · [Agency €149/mo](https://shipcheck.creasework.com/buy/instant?pack=agency_monthly&ref=github) · [Pricing & Demo](https://shipcheck.creasework.com/pricing) · [5-Tool MCP](https://shipcheck.creasework.com/mcp-server) · Action: [`shipcheck-action`](https://github.com/creasework/shipcheck-action) · Apify: [`shipcheck-apify-actor`](https://github.com/creasework/shipcheck-apify-actor)
 
 ### [DocParse](https://docparse.creasework.com) — Deterministic Invoice & Receipt OCR → JSON / CSV / French FEC
 
 - **Zero LLM Hallucinations:** Processed on Creasework's dedicated server (OVHcloud Canada) — zero third-party AI API calls. Real `pdftotext -layout` + Tesseract OCR fallback for PDFs, PNG/JPG receipts, and `.eml`/text.
 - **Accounting-Ready Outputs:** EU/FR VAT (`TVA`), `SIRET`/`SIREN`, `IBAN`/`BIC`, line items, ISO dates, standard **CSV**, and 18-column DGFiP **French FEC** exports (built-in drag-and-drop demo + 3 sample invoices on homepage).
 - **Pricing (2 mo free annual):** **Free** (15 docs/mo, no signup) · **Starter €29/mo** (500 docs) · **Pro €79/mo** (2,500 docs) · **Agency €199/mo** (10,000 docs).
-- **1-Click Subscribe:** [Starter €29/mo](https://docparse.creasework.com/buy/instant?pack=starter_monthly&ref=github) · [**Pro €79/mo**](https://docparse.creasework.com/buy/instant?pack=pro_monthly&ref=github) · [Agency €199/mo](https://docparse.creasework.com/buy/instant?pack=agency_monthly&ref=github) · [Pricing & Demo](https://docparse.creasework.com/pricing) · CLI: [`docparse-cli`](https://github.com/creasework/docparse-cli)
+- **1-Click Subscribe:** [Starter €29/mo](https://docparse.creasework.com/buy/instant?pack=starter_monthly&ref=github) · [**Pro €79/mo**](https://docparse.creasework.com/buy/instant?pack=pro_monthly&ref=github) · [Agency €199/mo](https://docparse.creasework.com/buy/instant?pack=agency_monthly&ref=github) · [Pricing & Demo](https://docparse.creasework.com/pricing) · [4-Tool MCP](https://docparse.creasework.com/mcp-server) · CLI: [`docparse-cli`](https://github.com/creasework/docparse-cli) · Apify: [`docparse-apify-actor`](https://github.com/creasework/docparse-apify-actor)
+
+### [LeadLens](https://leadlens.creasework.com) — B2B Company & Domain Enrichment API (Tech Stack + Email Infra)
+
+- **Zero LLM Hallucinations:** Processed on Creasework's dedicated server (OVHcloud Canada) — zero third-party AI API calls. Detects **56 B2B tech signatures** (`Stripe`, `HubSpot`, `Next.js`, `Cloudflare`, `PostHog`, etc.), **email provider** (`Google Workspace`, `Microsoft 365`, `Proton Mail`, etc.), `SPF`/`DMARC`/`MX`, 10 key pages, 6 socials, and **GDPR-clean role-only emails** (`hello@`, `sales@`, `support@`).
+- **Batch API & 4-Tool MCP:** `POST /v1/enrich/batch` (JSON or formula-safe CSV, Pro/Agency) + Streamable HTTP MCP at `https://leadlens.creasework.com/mcp`.
+- **Pricing (2 mo free annual):** **Free** (25 domains/mo, no signup) · **Starter €39/mo** (2,500 domains) · **Pro €99/mo** (10,000 domains + Batch/CSV) · **Agency €249/mo** (50,000 domains).
+- **1-Click Subscribe:** [Starter €39/mo](https://leadlens.creasework.com/buy/instant?pack=starter_monthly&ref=github) · [**Pro €99/mo**](https://leadlens.creasework.com/buy/instant?pack=pro_monthly&ref=github) · [Agency €249/mo](https://leadlens.creasework.com/buy/instant?pack=agency_monthly&ref=github) · [Pricing & Demo](https://leadlens.creasework.com/pricing) · [4-Tool MCP](https://leadlens.creasework.com/mcp-server) · CLI: [`leadlens-cli`](https://github.com/creasework/leadlens-cli) · Apify: [`leadlens-apify-actor`](https://github.com/creasework/leadlens-apify-actor)
 
 ## Other Products
 
@@ -109,9 +118,10 @@ curl -X POST https://shotmint.creasework.com/v1/schedules \
 
 ## Repositories & Integrations
 
-- **[`shipcheck-action`](https://github.com/creasework/shipcheck-action)** — Zero-dependency GitHub Action to audit SSL, security headers, broken links, SEO & DMARC/SPF on every deploy.
-- **[`docparse-cli`](https://github.com/creasework/docparse-cli)** — Zero-dependency CLI to batch-convert PDF/image invoices & receipts into JSON, CSV, or French FEC.
-- **[`regwatch-cli`](https://github.com/creasework/regwatch-cli)** — Zero-dependency CLI to track competitor pricing, legal ToS & changelogs with structured diffs & RFC 3161 proof.
+- **[`leadlens-cli`](https://github.com/creasework/leadlens-cli)** & **[`leadlens-apify-actor`](https://github.com/creasework/leadlens-apify-actor)** — B2B company & domain enrichment CLI and Apify Actor.
+- **[`shipcheck-action`](https://github.com/creasework/shipcheck-action)** & **[`shipcheck-apify-actor`](https://github.com/creasework/shipcheck-apify-actor)** — GitHub Action and Apify Actor to audit SSL, headers, broken links, SEO & DMARC/SPF.
+- **[`docparse-cli`](https://github.com/creasework/docparse-cli)** & **[`docparse-apify-actor`](https://github.com/creasework/docparse-apify-actor)** — CLI and Apify Actor for PDF/image invoice & receipt OCR to JSON, CSV & French FEC.
+- **[`regwatch-cli`](https://github.com/creasework/regwatch-cli)** & **[`regwatch-apify-actor`](https://github.com/creasework/regwatch-apify-actor)** — CLI and Apify Actor for competitor pricing, ToS & changelog monitoring with RFC 3161 proof.
 - **[`shotmint-sdk`](https://github.com/creasework/shotmint-sdk)** — Zero-dependency Node.js (`>=18`) and Python clients for Shotmint.
 - **[`shotmint-skill`](https://github.com/creasework/shotmint-skill)** — Single-file AI agent skill (`/skill.md`) and MCP recipes for Claude, Cursor, Windsurf, and OpenClaw.
 - **[`n8n-nodes-shotmint`](https://github.com/creasework/n8n-nodes-shotmint)** — Official Shotmint community node for n8n workflows.
@@ -126,6 +136,6 @@ Also available on **[Apify Store](https://apify.com/creasework)** and **[RapidAP
 
 ## Support & Security
 
-- **Website:** [creasework.com](https://creasework.com) · [shotmint](https://shotmint.creasework.com) · [regwatch](https://regwatch.creasework.com) · [shipcheck](https://shipcheck.creasework.com) · [docparse](https://docparse.creasework.com) · [zoneproof](https://zoneproof.creasework.com)
+- **Website:** [creasework.com](https://creasework.com) · [shotmint](https://shotmint.creasework.com) · [regwatch](https://regwatch.creasework.com) · [shipcheck](https://shipcheck.creasework.com) · [docparse](https://docparse.creasework.com) · [leadlens](https://leadlens.creasework.com) · [zoneproof](https://zoneproof.creasework.com)
 - **Contact / Billing / Security:** [hello@creasework.com](mailto:hello@creasework.com)
 - **Built by:** Creasework
