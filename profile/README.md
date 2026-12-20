@@ -10,13 +10,13 @@ No headless Chromium clusters to babysit. No third-party LLM hallucinations. Zer
 
 ## 7-Product Recurring B2B Suite (81 Live MCP Tools · 8 Registry Listings)
 
-Every flagship product ships its own dedicated **Streamable HTTP MCP server** (`/mcp` + `/mcp-server`), OpenAPI 3.1 spec (`/openapi.json`), Official MCP Registry entry (`com.creasework.*`), free starter tier, and flat monthly/annual billing (2 months free annual). **Founding members:** use code **`FOUNDING20`** at checkout for **20% off your first 3 months**.
+Every flagship product ships its own dedicated **Streamable HTTP MCP server** (`/mcp` + `/mcp-server`), OpenAPI 3.1 spec (`/openapi.json`), Official MCP Registry entry (`com.creasework.*`), free starter tier, and flat monthly/annual billing (2 months free annual). **Founding Member rate:** **20% off your first 3 months auto-applied at checkout** (`FOUNDING20`) on individual plans.
 
 - **All-in-One Remote MCP Hub:** [`creasework/creasework-mcp`](https://github.com/creasework/creasework-mcp) (Claude Code, Cursor, VS Code, Windsurf, Claude Desktop configs for all 7 servers / 81 tools)
 - **Ready-to-Import n8n Workflows:** [`creasework/creasework-n8n-workflows`](https://github.com/creasework/creasework-n8n-workflows) (6 workflows: DocParse, LeadLens, RegWatch, ShipCheck, GeoPulse, VatProof)
 
 > **Creasework All-Access Agency Pass — €199/mo or €1,990/yr (save 62% vs €523/mo separate)**
-> Pro-tier quotas across **all 7 B2B APIs & 81 MCP tools** in one subscription (**€159.20/mo** × 3 mo with code **`FOUNDING20`**).
+> Pro-tier quotas across **all 7 B2B APIs & 81 MCP tools** in one subscription (**€159.20/mo** × 3 mo — enter code **`FOUNDING20`** on Payment Link checkout).
 > [**Start Monthly (€199/mo)**](https://buy.stripe.com/3cI5kw4tO3DMdCXdHj6Vq00) · [Start Annual (€1,990/yr — 2 mo free)](https://buy.stripe.com/5kQ8wI7G04HQgP99r36Vq01) · *Dedicated Pro API key bundle across all 7 services emailed from `hello@creasework.com` within 1 hour of checkout · VAT included via Link/Stripe · 1-click cancel.*
 
 ### [Shotmint](https://shotmint.creasework.com) — Web Rendering, Scheduled Snapshots, ProofVault & 51-Tool MCP Server
@@ -155,7 +155,7 @@ curl -X POST https://shotmint.creasework.com/v1/schedules \
 - **[`zoneproof-cli`](https://github.com/creasework/zoneproof-cli)** & **[`zoneproof-apify-actor`](https://github.com/creasework/zoneproof-apify-actor)** — WHOIS/RDAP, DNS, SSL, and tech-stack tools.
 - **[`mbox-eml-inspector`](https://github.com/creasework/mbox-eml-inspector)** — Local-first email archive inspection helper.
 
-Also available on **[Apify Store](https://apify.com/creasework)** and **[RapidAPI](https://rapidapi.com/creasework-creasework-default/api/shotmint-all-in-one-agent-pdf-scrape-api)**.
+Also available on **[Apify Store](https://apify.com/creasework)** and **[RapidAPI Marketplace (8 Public APIs)](https://rapidapi.com/team/creasework-creasework-default)**.
 
 ---
 
