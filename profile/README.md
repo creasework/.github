@@ -15,6 +15,10 @@ Every flagship product ships its own dedicated **Streamable HTTP MCP server** (`
 - **All-in-One Remote MCP Hub:** [`creasework/creasework-mcp`](https://github.com/creasework/creasework-mcp) (Claude Code, Cursor, VS Code, Windsurf, Claude Desktop configs for all 7 servers / 83 tools — 6/7 OAuth 2.1 + PKCE S256)
 - **Ready-to-Import n8n Workflows:** [`creasework/creasework-n8n-workflows`](https://github.com/creasework/creasework-n8n-workflows) (7 workflows: Shotmint ProofVault, DocParse, LeadLens, RegWatch, ShipCheck, GeoPulse, VatProof)
 
+> **Creasework Builder Pass — €29/mo or €290/yr (beats 4+ individual Solo apps)**
+> Solo-tier API & MCP quotas across **all 7 B2B services & 83 MCP tools** (6/7 with OAuth 2.1 + PKCE sign-in) in one subscription (**€23.20/mo** × 3 mo with `FOUNDING20` · **€232/yr** Yr 1). Instant self-serve Solo API keys across DocParse, VatProof, ShipCheck, GeoPulse, LeadLens & RegWatch on redirect (+ Shotmint Starter 3,000 cr/mo provisioned via claim ref within 1 business hour — zero extra charge).
+> [**Start Monthly (€23.20/mo × 3 mo)**](https://buy.stripe.com/3cI6oA8K4gqy9mH1YB6Vq04?prefilled_promo_code=FOUNDING20) · [Start Annual (€232/yr Yr 1)](https://buy.stripe.com/4gM5kwe4ob6e8iDcDf6Vq05?prefilled_promo_code=FOUNDING20) · [Details](https://creasework.com/#builder-pass) · *VAT included & B2B invoice via Link/Stripe · 1-click cancel.*
+>
 > **Creasework All-Access Agency Pass — €199/mo or €1,990/yr (save 62% vs €523/mo separate)**
 > Pro-tier quotas across **all 7 B2B APIs & 83 MCP tools** in one subscription (**€159.20/mo** × 3 mo — enter code **`FOUNDING20`** on Payment Link checkout).
 > [**Start Monthly (€199/mo)**](https://buy.stripe.com/3cI5kw4tO3DMdCXdHj6Vq00) · [Start Annual (€1,990/yr — 2 mo free)](https://buy.stripe.com/5kQ8wI7G04HQgP99r36Vq01) · *Dedicated Pro API key bundle across all 7 services emailed from `hello@creasework.com` within 1 hour of checkout · VAT included via Link/Stripe · 1-click cancel.*
