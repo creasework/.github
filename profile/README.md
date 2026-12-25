@@ -10,9 +10,9 @@ No headless Chromium clusters to babysit. No third-party LLM hallucinations. Zer
 
 ## 7-Product Recurring B2B Suite (83 Live MCP Tools · 8 Registry Listings)
 
-Every flagship product ships its own dedicated **Streamable HTTP MCP server** (`/mcp` + `/mcp-server`), OpenAPI 3.1 spec (`/openapi.json`), Official MCP Registry entry (`com.creasework.*`), free starter tier, and flat monthly/annual billing (2 months free annual). **Founding Member rate:** **20% off your first 3 months auto-applied at checkout** (`FOUNDING20`) on individual plans.
+Every flagship product ships its own dedicated **Streamable HTTP MCP server** (`/mcp` + `/mcp-server` — **6 of 7 with 1-click OAuth 2.1 + PKCE S256 sign-in**), OpenAPI 3.1 spec (`/openapi.json`), Official MCP Registry entry (`com.creasework.*`), free starter tier, and flat monthly/annual billing (2 months free annual). **Founding Member rate:** **20% off your first 3 months auto-applied at checkout** (`FOUNDING20`) on individual plans.
 
-- **All-in-One Remote MCP Hub:** [`creasework/creasework-mcp`](https://github.com/creasework/creasework-mcp) (Claude Code, Cursor, VS Code, Windsurf, Claude Desktop configs for all 7 servers / 83 tools)
+- **All-in-One Remote MCP Hub:** [`creasework/creasework-mcp`](https://github.com/creasework/creasework-mcp) (Claude Code, Cursor, VS Code, Windsurf, Claude Desktop configs for all 7 servers / 83 tools — 6/7 OAuth 2.1 + PKCE S256)
 - **Ready-to-Import n8n Workflows:** [`creasework/creasework-n8n-workflows`](https://github.com/creasework/creasework-n8n-workflows) (7 workflows: Shotmint ProofVault, DocParse, LeadLens, RegWatch, ShipCheck, GeoPulse, VatProof)
 
 > **Creasework All-Access Agency Pass — €199/mo or €1,990/yr (save 62% vs €523/mo separate)**
@@ -39,7 +39,7 @@ Every flagship product ships its own dedicated **Streamable HTTP MCP server** (`
 | **Pro** *(Most Popular)* | **€31.20/mo** *(reg. €39)* | €390/yr | 15,000 credits | 30 scheduled snapshots · visual diffs · **ProofVault RFC 3161 (12-mo retention)** · 50 watchdog monitors · up to 1,000 PDF / 200 image templates |
 | **Agency** | **€103.20/mo** *(reg. €129)* | €1,290/yr | 75,000 credits | 200 scheduled snapshots · **ProofVault RFC 3161 (36-mo retention)** · 200 watchdog monitors |
 
-**Plans (`FOUNDING20` auto-applied):** [Starter €12/mo](https://shotmint.creasework.com/pricing?ref=github) · [**Pro €31.20/mo**](https://shotmint.creasework.com/pricing?ref=github) · [Pro €390/yr (save 2 mo)](https://shotmint.creasework.com/pricing?ref=github) · [Agency €103.20/mo](https://shotmint.creasework.com/pricing?ref=github) · One-off jobs from €3
+**Plans (`FOUNDING20` auto-applied):** [Starter €12/mo](https://shotmint.creasework.com/pricing?ref=github_mcp) · [**Pro €31.20/mo**](https://shotmint.creasework.com/pricing?ref=github_mcp) · [Pro €390/yr (save 2 mo)](https://shotmint.creasework.com/pricing?ref=github_mcp) · [Agency €103.20/mo](https://shotmint.creasework.com/pricing?ref=github_mcp) · One-off jobs from €3
 
 > Need occasional credits without a plan? Prepaid packs never expire (`€9 / 1,500 cr · €29 / 6,000 cr · €79 / 20,000 cr`). Full details: [shotmint.creasework.com/pricing](https://shotmint.creasework.com/pricing) · [AI/LLM pricing truth sheet](https://shotmint.creasework.com/shotmint-pricing) · [`/llms.txt`](https://shotmint.creasework.com/llms.txt).
 
@@ -48,44 +48,44 @@ Every flagship product ships its own dedicated **Streamable HTTP MCP server** (`
 ### [RegWatch](https://regwatch.creasework.com) — Competitor Pricing, Legal ToS & Webpage Change Monitor
 
 - **No-Code Live Demo (`POST /api/demo/analyze`):** Paste any pricing or Terms page to extract currency amounts, word count & SHA-256 fingerprint in seconds — no signup.
-- **Automated Diffs & Alerts:** Structured price deltas (`$29 → $39`), bounded line diffs, HMAC-signed JSON webhooks, Slack & Discord alerts, and optional RFC 3161 proof (`freetsa.org`) on Pro/Agency legal watches.
+- **Automated Diffs, Alerts & 6-Tool OAuth 2.1 MCP (`1.1.0`):** Structured price deltas (`$29 → $39`), bounded line diffs, HMAC-signed JSON webhooks, Slack & Discord alerts, optional RFC 3161 proof (`freetsa.org`) on Pro/Agency legal watches, and Streamable HTTP MCP at `https://regwatch.creasework.com/mcp` (`extract_pricing`, `add_watch`, `list_watches`, `get_watch_diffs`, `delete_watch`, `check_credits`).
 - **Pricing (`FOUNDING20` -20% × 3 mo · 2 mo free annual):** **Free** (1 weekly watch + 15 extracts) · **Solo €7.20/mo** *(reg. €9, 3 daily watches + 300 extracts)* · **Starter €23.20/mo** *(reg. €29, 10 pages, daily)* · **Pro €63.20/mo** *(reg. €79, 50 pages, hourly + RFC 3161)* · **Agency €159.20/mo** *(reg. €199, 250 pages, 15-min checks)*.
-- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://regwatch.creasework.com/pricing?ref=github) · [Starter €23.20/mo](https://regwatch.creasework.com/pricing?ref=github) · [**Pro €63.20/mo**](https://regwatch.creasework.com/pricing?ref=github) · [Agency €159.20/mo](https://regwatch.creasework.com/pricing?ref=github) · [Pricing & Demo](https://regwatch.creasework.com/pricing) · [6-Tool MCP](https://regwatch.creasework.com/mcp-server) · CLI: [`regwatch-cli`](https://github.com/creasework/regwatch-cli) · Apify: [`regwatch-apify-actor`](https://github.com/creasework/regwatch-apify-actor)
+- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://regwatch.creasework.com/pricing?ref=github_mcp) · [Starter €23.20/mo](https://regwatch.creasework.com/pricing?ref=github_mcp) · [**Pro €63.20/mo**](https://regwatch.creasework.com/pricing?ref=github_mcp) · [Agency €159.20/mo](https://regwatch.creasework.com/pricing?ref=github_mcp) · [Pricing & Demo](https://regwatch.creasework.com/pricing?ref=github_mcp) · [6-Tool OAuth 2.1 MCP (`1.1.0`)](https://regwatch.creasework.com/mcp-server) · CLI: [`regwatch-cli`](https://github.com/creasework/regwatch-cli) · Apify: [`regwatch-apify-actor`](https://github.com/creasework/regwatch-apify-actor)
 
 ### [ShipCheck](https://shipcheck.creasework.com) — Website Health Audit (Grade A–F) & 24/7 Monitoring
 
 - **Instant 6-Pillar Audit (`POST /api/demo/audit`):** Uptime/TTFB/redirects, real TLS/SSL certificate expiry, security headers, live broken links, SEO/AI-readiness (`robots.txt`, `sitemap.xml`, `llms.txt`), and email DNS (`SPF`, `DMARC`, `MX`) — plus printable agency-ready reports (`/report/:id`).
-- **CI/CD Gate & Alerts:** Fail deploys on critical regressions with [`creasework/shipcheck-action`](https://github.com/creasework/shipcheck-action) + continuous Slack/Discord/Webhook alerts.
-- **Pricing (`FOUNDING20` -20% × 3 mo · 2 mo free annual):** **Free** (15/mo) · **Solo €7.20/mo** *(reg. €9, 2 sites daily, 250 audits)* · **Starter €15.20/mo** *(reg. €19, 5 sites, hourly)* · **Pro €39.20/mo** *(reg. €49, 25 sites, 15-min + CI API)* · **Agency €119.20/mo** *(reg. €149, 100 sites + white-label reports)*.
-- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://shipcheck.creasework.com/pricing?ref=github) · [Starter €15.20/mo](https://shipcheck.creasework.com/pricing?ref=github) · [**Pro €39.20/mo**](https://shipcheck.creasework.com/pricing?ref=github) · [Agency €119.20/mo](https://shipcheck.creasework.com/pricing?ref=github) · [Pricing & Demo](https://shipcheck.creasework.com/pricing) · [5-Tool MCP](https://shipcheck.creasework.com/mcp-server) · Action: [`shipcheck-action`](https://github.com/creasework/shipcheck-action) · Apify: [`shipcheck-apify-actor`](https://github.com/creasework/shipcheck-apify-actor)
+- **CI/CD Gate & 6-Tool OAuth 2.1 MCP (`1.1.0`):** Fail deploys on critical regressions with [`creasework/shipcheck-action`](https://github.com/creasework/shipcheck-action) + continuous Slack/Discord/Webhook alerts + Streamable HTTP MCP (`audit_website`, `create_audit_report`, `add_monitored_site`, `list_monitored_sites`, `delete_monitored_site`, `check_credits`).
+- **Pricing (`FOUNDING20` -20% × 3 mo · 2 mo free annual):** **Free** (10 audits/mo · 1 site) · **Solo €7.20/mo** *(reg. €9, 2 sites daily, 250 audits)* · **Starter €15.20/mo** *(reg. €19, 5 sites, hourly)* · **Pro €39.20/mo** *(reg. €49, 25 sites, 15-min + CI API)* · **Agency €119.20/mo** *(reg. €149, 100 sites + white-label reports)*.
+- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://shipcheck.creasework.com/pricing?ref=github_mcp) · [Starter €15.20/mo](https://shipcheck.creasework.com/pricing?ref=github_mcp) · [**Pro €39.20/mo**](https://shipcheck.creasework.com/pricing?ref=github_mcp) · [Agency €119.20/mo](https://shipcheck.creasework.com/pricing?ref=github_mcp) · [Pricing & Demo](https://shipcheck.creasework.com/pricing?ref=github_mcp) · [6-Tool OAuth 2.1 MCP (`1.1.0`)](https://shipcheck.creasework.com/mcp-server) · Action: [`shipcheck-action`](https://github.com/creasework/shipcheck-action) · Apify: [`shipcheck-apify-actor`](https://github.com/creasework/shipcheck-apify-actor)
 
 ### [DocParse](https://docparse.creasework.com) — Deterministic Invoice & Receipt OCR → JSON / CSV / French FEC
 
 - **Zero LLM Hallucinations:** Processed on Creasework's dedicated server (OVHcloud Canada) — zero third-party AI API calls. Real `pdftotext -layout` + Tesseract OCR fallback for PDFs, PNG/JPG receipts, and `.eml`/text.
-- **Accounting-Ready Outputs:** EU/FR VAT (`TVA`), `SIRET`/`SIREN`, `IBAN`/`BIC`, line items, ISO dates, standard **CSV**, and 18-column DGFiP **French FEC** exports (built-in drag-and-drop demo + 3 sample invoices on homepage).
+- **Accounting-Ready Outputs & 3-Tool OAuth 2.1 MCP (`1.1.0`):** EU/FR VAT (`TVA`), `SIRET`/`SIREN`, `IBAN`/`BIC`, line items, ISO dates, standard **CSV**, and 18-column DGFiP **French FEC** exports + Streamable HTTP MCP (`parse_invoice_url`, `parse_invoice_text`, `check_credits`).
 - **Pricing (`FOUNDING20` -20% × 3 mo · 2 mo free annual):** **Free** (15 docs/mo, no signup) · **Solo €7.20/mo** *(reg. €9, 120 docs)* · **Starter €23.20/mo** *(reg. €29, 500 docs)* · **Pro €63.20/mo** *(reg. €79, 2,500 docs)* · **Agency €159.20/mo** *(reg. €199, 10,000 docs)*.
-- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://docparse.creasework.com/pricing?ref=github) · [Starter €23.20/mo](https://docparse.creasework.com/pricing?ref=github) · [**Pro €63.20/mo**](https://docparse.creasework.com/pricing?ref=github) · [Agency €159.20/mo](https://docparse.creasework.com/pricing?ref=github) · [Pricing & Demo](https://docparse.creasework.com/pricing) · [No-Code Workspace](https://docparse.creasework.com/workspace) · [4-Tool MCP](https://docparse.creasework.com/mcp-server) · CLI: [`docparse-cli`](https://github.com/creasework/docparse-cli) · Apify: [`docparse-apify-actor`](https://github.com/creasework/docparse-apify-actor)
+- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://docparse.creasework.com/pricing?ref=github_mcp) · [Starter €23.20/mo](https://docparse.creasework.com/pricing?ref=github_mcp) · [**Pro €63.20/mo**](https://docparse.creasework.com/pricing?ref=github_mcp) · [Agency €159.20/mo](https://docparse.creasework.com/pricing?ref=github_mcp) · [Pricing & Demo](https://docparse.creasework.com/pricing?ref=github_mcp) · [No-Code Workspace](https://docparse.creasework.com/workspace) · [3-Tool OAuth 2.1 MCP (`1.1.0`)](https://docparse.creasework.com/mcp-server) · CLI: [`docparse-cli`](https://github.com/creasework/docparse-cli) · Apify: [`docparse-apify-actor`](https://github.com/creasework/docparse-apify-actor)
 
 ### [LeadLens](https://leadlens.creasework.com) — B2B Company & Domain Enrichment API (Tech Stack + Email Infra)
 
 - **Zero LLM Hallucinations:** Processed on Creasework's dedicated server (OVHcloud Canada) — zero third-party AI API calls. Detects **56 B2B tech signatures** (`Stripe`, `HubSpot`, `Next.js`, `Cloudflare`, `PostHog`, etc.), **email provider** (`Google Workspace`, `Microsoft 365`, `Proton Mail`, etc.), `SPF`/`DMARC`/`MX`, 10 key pages, 6 socials, and **GDPR-clean role-only emails** (`hello@`, `sales@`, `support@`).
-- **Batch API & 4-Tool MCP:** `POST /v1/enrich/batch` (JSON or formula-safe CSV, Pro/Agency) + Streamable HTTP MCP at `https://leadlens.creasework.com/mcp`.
+- **Batch API & 3-Tool OAuth 2.1 MCP (`1.1.0`):** `POST /v1/enrich/batch` (JSON or formula-safe CSV, Pro/Agency) + Streamable HTTP MCP at `https://leadlens.creasework.com/mcp` (`enrich_company`, `batch_enrich`, `check_credits`).
 - **Pricing (`FOUNDING20` -20% × 3 mo · 2 mo free annual):** **Free** (25 domains/mo, no signup) · **Solo €7.20/mo** *(reg. €9, 500 domains)* · **Starter €31.20/mo** *(reg. €39, 2,500 domains)* · **Pro €79.20/mo** *(reg. €99, 10,000 domains + Batch/CSV)* · **Agency €199.20/mo** *(reg. €249, 40,000 domains)*.
-- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://leadlens.creasework.com/pricing?ref=github) · [Starter €31.20/mo](https://leadlens.creasework.com/pricing?ref=github) · [**Pro €79.20/mo**](https://leadlens.creasework.com/pricing?ref=github) · [Agency €199.20/mo](https://leadlens.creasework.com/pricing?ref=github) · [Pricing & Demo](https://leadlens.creasework.com/pricing) · [4-Tool MCP](https://leadlens.creasework.com/mcp-server) · CLI: [`leadlens-cli`](https://github.com/creasework/leadlens-cli) · Apify: [`leadlens-apify-actor`](https://github.com/creasework/leadlens-apify-actor)
+- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://leadlens.creasework.com/pricing?ref=github_mcp) · [Starter €31.20/mo](https://leadlens.creasework.com/pricing?ref=github_mcp) · [**Pro €79.20/mo**](https://leadlens.creasework.com/pricing?ref=github_mcp) · [Agency €199.20/mo](https://leadlens.creasework.com/pricing?ref=github_mcp) · [Pricing & Demo](https://leadlens.creasework.com/pricing?ref=github_mcp) · [3-Tool OAuth 2.1 MCP (`1.1.0`)](https://leadlens.creasework.com/mcp-server) · CLI: [`leadlens-cli`](https://github.com/creasework/leadlens-cli) · Apify: [`leadlens-apify-actor`](https://github.com/creasework/leadlens-apify-actor)
 
 ### [GeoPulse](https://geopulse.creasework.com) — AI Search & GEO Readiness Auditor (`robots.txt` + `/llms.txt` + JSON-LD)
 
 - **7-Pillar AI Search Audit:** Checks `robots.txt` access for `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, `GPTBot`, validates & **auto-generates `/llms.txt`**, catches JS-only blank SPA shells, inspects JSON-LD graphs, raw-HTML pricing readability, `sitemap.xml`, and WAF challenge risk.
-- **CI/CD Gate & 6-Tool MCP:** Fail deploys when an AI search bot gets blocked using [`creasework/geopulse-action`](https://github.com/creasework/geopulse-action) (`@v1`) + side-by-side competitor compare (`POST /v1/compare`) + Streamable HTTP MCP at `https://geopulse.creasework.com/mcp`.
-- **Pricing (`FOUNDING20` -20% × 3 mo · 2 mo free annual):** **Free** (15/mo, `POST /v1/keys/free`) · **Solo €7.20/mo** *(reg. €9, 2 domains daily, 150 audits)* · **Starter €23.20/mo** *(reg. €29)* · **Pro €63.20/mo** *(reg. €79, Competitor Compare + MCP)* · **Agency €159.20/mo** *(reg. €199, White-label Reports)*.
-- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://geopulse.creasework.com/pricing?ref=github) · [Starter €23.20/mo](https://geopulse.creasework.com/pricing?ref=github) · [**Pro €63.20/mo**](https://geopulse.creasework.com/pricing?ref=github) · [Agency €159.20/mo](https://geopulse.creasework.com/pricing?ref=github) · [Pricing & Demo](https://geopulse.creasework.com/pricing) · [Top-50 Benchmark](https://geopulse.creasework.com/benchmark) · [6-Tool MCP](https://geopulse.creasework.com/mcp-server) · Action: [`geopulse-action`](https://github.com/creasework/geopulse-action) · CLI: [`geopulse-cli`](https://github.com/creasework/geopulse-cli) · Apify: [`geopulse-apify-actor`](https://github.com/creasework/geopulse-apify-actor)
+- **CI/CD Gate & 7-Tool OAuth 2.1 MCP (`1.1.0`):** Fail deploys when an AI search bot gets blocked using [`creasework/geopulse-action`](https://github.com/creasework/geopulse-action) (`@v1`) + side-by-side competitor compare (`POST /v1/compare`) + Streamable HTTP MCP at `https://geopulse.creasework.com/mcp` (`audit_ai_readiness`, `generate_llms_txt`, `compare_geo`, `add_monitored_domain`, `list_monitored_domains`, `delete_monitored_domain`, `check_credits`).
+- **Pricing (`FOUNDING20` -20% × 3 mo · 2 mo free annual):** **Free** (15 audits/mo · 1 domain, `POST /v1/keys/free`) · **Solo €7.20/mo** *(reg. €9, 2 domains daily, 150 audits)* · **Starter €23.20/mo** *(reg. €29)* · **Pro €63.20/mo** *(reg. €79, Competitor Compare + MCP)* · **Agency €159.20/mo** *(reg. €199, White-label Reports)*.
+- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://geopulse.creasework.com/pricing?ref=github_mcp) · [Starter €23.20/mo](https://geopulse.creasework.com/pricing?ref=github_mcp) · [**Pro €63.20/mo**](https://geopulse.creasework.com/pricing?ref=github_mcp) · [Agency €159.20/mo](https://geopulse.creasework.com/pricing?ref=github_mcp) · [Pricing & Demo](https://geopulse.creasework.com/pricing?ref=github_mcp) · [Top-50 Benchmark](https://geopulse.creasework.com/benchmark) · [7-Tool OAuth 2.1 MCP (`1.1.0`)](https://geopulse.creasework.com/mcp-server) · Action: [`geopulse-action`](https://github.com/creasework/geopulse-action) · CLI: [`geopulse-cli`](https://github.com/creasework/geopulse-cli) · Apify: [`geopulse-apify-actor`](https://github.com/creasework/geopulse-apify-actor)
 
 ### [VatProof](https://vatproof.creasework.com) — EU VIES VAT, FR INSEE SIRET, IBAN Mod-97 & Factur-X EN 16931 API
 
 - **Zero LLM Hallucinations (OVHcloud Canada):** Live EU VIES VAT validation (optional requester VAT for official consultation number), French INSEE `recherche-entreprises.api.gouv.fr` SIRET/SIREN lookup, `BigInt` ISO 13616 IBAN Mod-97 + BIC, zero-XXE Factur-X/ZUGFeRD/EN 16931 XML validator, and unified KYB compliance checks with optional RFC 3161 proof (`freetsa.org`, *non-notary technical timestamp*).
-- **Batch API & 7-Tool MCP:** `POST /v1/kyb/batch` (up to 25 entities, JSON or formula-safe CSV) + Streamable HTTP MCP at `https://vatproof.creasework.com/mcp` (incl. `get_free_key`, `check_credits`).
+- **Batch API & 7-Tool MCP (`1.0.0` · API Key):** `POST /v1/kyb/batch` (up to 25 entities, JSON or formula-safe CSV) + Streamable HTTP MCP at `https://vatproof.creasework.com/mcp` (`verify_eu_vat`, `lookup_french_company`, `validate_iban_bic`, `validate_facturx_xml`, `run_kyb_compliance_check`, `get_free_key`, `check_credits`).
 - **Pricing (`FOUNDING20` -20% × 3 mo · 2 mo free annual):** **Free** (25 checks/mo, no signup) · **Solo €7.20/mo** *(reg. €9, 250 checks)* · **Starter €31.20/mo** *(reg. €39, 1,000 checks)* · **Pro €79.20/mo** *(reg. €99, 5,000 checks + Batch + RFC 3161)* · **Agency €199.20/mo** *(reg. €249, 25,000 checks + White-label Report)*.
-- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://vatproof.creasework.com/pricing?ref=github) · [Starter €31.20/mo](https://vatproof.creasework.com/pricing?ref=github) · [**Pro €79.20/mo**](https://vatproof.creasework.com/pricing?ref=github) · [Agency €199.20/mo](https://vatproof.creasework.com/pricing?ref=github) · [Pricing & Demo](https://vatproof.creasework.com/pricing) · [7-Tool MCP](https://vatproof.creasework.com/mcp-server) · CLI: [`vatproof-cli`](https://github.com/creasework/vatproof-cli) · Apify: [`vatproof-apify-actor`](https://github.com/creasework/vatproof-apify-actor)
+- **Plans (`FOUNDING20` auto-applied):** [Solo €7.20/mo](https://vatproof.creasework.com/pricing?ref=github_mcp) · [Starter €31.20/mo](https://vatproof.creasework.com/pricing?ref=github_mcp) · [**Pro €79.20/mo**](https://vatproof.creasework.com/pricing?ref=github_mcp) · [Agency €199.20/mo](https://vatproof.creasework.com/pricing?ref=github_mcp) · [Pricing & Demo](https://vatproof.creasework.com/pricing?ref=github_mcp) · [7-Tool MCP (`1.0.0`)](https://vatproof.creasework.com/mcp-server) · CLI: [`vatproof-cli`](https://github.com/creasework/vatproof-cli) · Apify: [`vatproof-apify-actor`](https://github.com/creasework/vatproof-apify-actor)
 
 ## Other Products
 
@@ -105,22 +105,24 @@ Pixel-calibrated hyperlinked PDF planners & reusable notebooks for reMarkable 2,
 
 ### 1. Remote MCP Server (Streamable HTTP + OAuth 2.1)
 
+**6 of 7 servers** (`shotmint`, `geopulse`, `regwatch`, `shipcheck`, `docparse`, `leadlens`) support 1-click **OAuth 2.1 + PKCE S256** — zero manual API key pasting:
+
 ```json
 {
   "mcpServers": {
-    "shotmint": {
-      "url": "https://shotmint.creasework.com/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_KEY"
-      }
-    }
+    "shotmint": { "url": "https://shotmint.creasework.com/mcp" },
+    "geopulse": { "url": "https://geopulse.creasework.com/mcp" },
+    "regwatch": { "url": "https://regwatch.creasework.com/mcp" },
+    "shipcheck": { "url": "https://shipcheck.creasework.com/mcp" },
+    "docparse": { "url": "https://docparse.creasework.com/mcp" },
+    "leadlens": { "url": "https://leadlens.creasework.com/mcp" }
   }
 }
 ```
 
-- **Claude Code:** `claude mcp add --transport http shotmint https://shotmint.creasework.com/mcp` *(OAuth 2.1 or pass `--header "Authorization: Bearer YOUR_KEY"`)*
-- **Claude Desktop / claude.ai:** Settings → Connectors → Add custom connector → `https://shotmint.creasework.com/mcp` *(OAuth 2.1)*
-- **No key yet?** Agents can self-provision a free key (15 renders/mo, no signup) via the `get_free_key` tool or `POST https://shotmint.creasework.com/v1/keys/free`.
+- **Claude Code:** `claude mcp add --transport http <service> https://<service>.creasework.com/mcp` *(OAuth 2.1 + PKCE S256 on 6/7 servers; pass `--header "Authorization: Bearer YOUR_KEY"` for VatProof or headless scripts)*
+- **Claude Desktop / claude.ai:** Settings → Connectors → Add custom connector → `https://<service>.creasework.com/mcp` *(OAuth 2.1)*
+- **No key yet?** Click **"Create a free account and connect"** in the OAuth prompt (no email, password, or card) or call `POST https://<service>.creasework.com/v1/keys/free`.
 
 ### 2. REST API (cURL)
 
@@ -143,7 +145,7 @@ curl -X POST https://shotmint.creasework.com/v1/schedules \
 
 ## Repositories & Integrations
 
-- **[`creasework-mcp`](https://github.com/creasework/creasework-mcp)** — All-in-one Remote MCP Suite hub (**7 servers, 83 live tools**, Official MCP Registry `com.creasework.*`).
+- **[`creasework-mcp`](https://github.com/creasework/creasework-mcp)** — All-in-one Remote MCP Suite hub (**7 servers, 83 live tools, 6/7 OAuth 2.1 + PKCE S256**, Official MCP Registry `com.creasework.*`).
 - **[`creasework-n8n-workflows`](https://github.com/creasework/creasework-n8n-workflows)** — 7 ready-to-import n8n workflow JSON templates for Shotmint ProofVault, DocParse, LeadLens, RegWatch, ShipCheck, GeoPulse & VatProof.
 - **[`vatproof-cli`](https://github.com/creasework/vatproof-cli)** & **[`vatproof-apify-actor`](https://github.com/creasework/vatproof-apify-actor)** — EU VAT (VIES), FR SIRET/SIREN, IBAN/BIC & Factur-X EN 16931 CLI and Apify Actor.
 - **[`geopulse-action`](https://github.com/creasework/geopulse-action)**, **[`geopulse-cli`](https://github.com/creasework/geopulse-cli)** & **[`geopulse-apify-actor`](https://github.com/creasework/geopulse-apify-actor)** — AI Search / GEO audit GitHub Action (`@v1`), CLI, and Apify Actor.
